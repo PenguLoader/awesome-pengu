@@ -59,6 +59,8 @@
 
 * [Better LoL Chat](https://github.com/12boost/better-lol-chat) - Improves post-game chat with champion names and icons, team-colored messages, a larger chat window, and more.
 
+- [Teamfight Damage](https://github.com/nbtiantian123/teamfight-damage) - Query damage dealt/taken in any time segment of a match, with pings and spell-cast stats.
+
 ## Themes
 
 * [Acrylical](https://github.com/PrincessAkira/league-launcher-theme/tree/main/Acrylical) - A minimalist theme that supports transparency effect.

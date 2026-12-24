@@ -59,6 +59,8 @@
 
 * [Better LoL Chat](https://github.com/12boost/better-lol-chat) - Improves post-game chat with champion names and icons, team-colored messages, a larger chat window, and more.
 
+* [Status Cycler](https://github.com/PickleMan777/Pengu-Loader---Status-Cycler) - Cycles through a personalisable list of League status messages.
+
 ## Themes
 
 * [Acrylical](https://github.com/PrincessAkira/league-launcher-theme/tree/main/Acrylical) - A minimalist theme that supports transparency effect.
